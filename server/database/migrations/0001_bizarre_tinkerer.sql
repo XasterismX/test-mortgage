@@ -1,0 +1,1 @@
+ALTER TABLE `MortgageProfiles` DROP COLUMN `asdasd`;
